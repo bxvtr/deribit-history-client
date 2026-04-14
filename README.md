@@ -49,34 +49,19 @@ In short: great for macro/strategy-level work — not for HFT or latency-sensiti
 
 ## 📦 Project Structure
 
-```text
-src/deribit_history_client/
-    client.py
-    read.py
-    schemas/
-        get_instrument.json
-        get_instruments.json
-        get_trades_by_sequence.json
-
-scripts/
-    generate_schemas.py
-
-tests/
-    unit/
-    integration/
-
-docs/
-    conf.py
-    index.rst
-    api.rst
-
-.github/workflows/
-    ci.yaml
-    lint.yaml
-    docs.yaml
-
-pyproject.toml
-README.md
+```
+.
+├── docker-compose.override.yaml
+├── docker-compose.yaml
+├── pyproject.toml
+├── pytest.ini
+├── docs/
+├── scripts/
+├── src/
+│   └── deribit_history_client/
+├── tests/
+├── CONTRIBUTING.md
+└── README.md
 ```
 
 ---
