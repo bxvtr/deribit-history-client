@@ -21,7 +21,7 @@ This project is intentionally simple, dependency-light, and easy to integrate in
 - Sphinx documentation for the entire library  
 - GitHub Actions for linting, testing, and documentation deployment
 
-## Timestamp Caveat (Important for Backtesting)
+## Timestamp Caveat
 
 The historical trade data provided by the Deribit API contains **exchange timestamps only**.
 
@@ -100,7 +100,7 @@ Integration tests using the live Deribit API:
 pytest -m external
 ```
 
-## API Shape Validation (Schema Checking)
+## API Shape Validation
 
 This project includes JSON schema files under:
 
@@ -133,8 +133,6 @@ This script:
 Use this **only when the API format changes** and the schemas need to be updated.
 
 ## Documentation
-
-[Online documentation](https://bxvtr.github.io/deribit-history-client/)
 
 Build locally:
 
