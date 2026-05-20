@@ -6,8 +6,6 @@ Only the latest state of the `main` branch is actively maintained.
 
 Earlier commits, released versions, and forks may not receive security fixes or vulnerability patches.
 
----
-
 ## Reporting a Vulnerability
 
 If a security issue is identified, **do not open a public GitHub issue**.
@@ -25,8 +23,6 @@ A vulnerability report should include:
 - Potential impact (data corruption, denial of service, unexpected API behavior, etc.)
 
 All reports are handled using responsible disclosure practices.
-
----
 
 ## Security Scope
 
@@ -47,8 +43,6 @@ Primary security considerations include:
 
 Since the client only interacts with **public, unauthenticated endpoints**, no API credentials or private account data are handled.
 
----
-
 ## Dependency Security
 
 - Dependencies are explicitly defined in `pyproject.toml`
@@ -56,8 +50,6 @@ Since the client only interacts with **public, unauthenticated endpoints**, no A
 - Security-related dependency updates are prioritized
 
 CI is expected to catch test failures and linting issues related to updates.
-
----
 
 ## Responsible Usage
 
@@ -68,8 +60,6 @@ Users are responsible for:
 - Keeping their Python environment and dependencies up to date
 
 This project does not manage authentication, permissions, or infrastructure security.
-
----
 
 ## Disclosure Policy
 

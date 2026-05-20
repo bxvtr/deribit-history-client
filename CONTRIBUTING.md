@@ -13,8 +13,6 @@ Contributions should prioritize clarity, correctness, and long-term maintainabil
 
 The goal is a small, reliable library that makes historical data access predictable and safe.
 
----
-
 ## Design Principles
 
 All changes should align with the following principles:
@@ -26,8 +24,6 @@ All changes should align with the following principles:
 - Backwards compatibility whenever reasonably possible
 
 Avoid introducing complex frameworks, heavy abstractions, or opaque magic that obscures how data is fetched or validated.
-
----
 
 ## Contribution Workflow
 
@@ -42,8 +38,6 @@ The Pull Request should clearly explain:
 - Any changes to API behavior or schemas
 - Impact on existing users or integrations
 
----
-
 ## Commit Conventions
 
 Use concise and descriptive commit messages:
@@ -55,8 +49,6 @@ docs: clarify timestamp limitations
 test: improve schema validation coverage
 refactor: simplify request layer
 ```
-
----
 
 ## Development Setup
 
@@ -84,8 +76,6 @@ Run integration tests against the live Deribit API:
 pytest -m external
 ```
 
----
-
 ## Schema Updates
 
 If the Deribit API response format changes:
@@ -101,8 +91,6 @@ Before committing updated schemas:
 - Document any breaking structural changes in the PR
 
 Schema regeneration should be intentional and not part of unrelated changes.
-
----
 
 ## Testing & Validation
 
